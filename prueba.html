@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Página de prueba de interacciones de Atelier Élise.">
+  <meta name="theme-color" content="#f6f1e9">
+  <title>Página de prueba — Atelier Élise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scrypt.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Atelier Élise, inicio">atelier <span>élise</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="menu-toggle-label">Menú</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Navegación principal">
+        <a href="index.html#historia">Nuestra historia</a><a href="index.html#coleccion">Colección</a><a href="index.html#precios">Precios</a><a href="index.html#visitanos">Visítanos</a><a href="index.html#pagos">Pagos</a>
+        <details class="nav-more"><summary>El proyecto</summary><div class="nav-dropdown"><a href="menu.html">Menú general</a><a href="experiencia-usuario.html">Experiencia de usuario</a><a href="diseno-responsivo.html">Diseño responsivo</a><a href="prueba.html" aria-current="page">Página de prueba</a></div></details>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="subpage-hero"><p class="eyebrow">Un pequeño ensayo</p><h1>Probemos que<br><em>todo funciona.</em></h1><p>Esta página permite comprobar el menú adaptable y una interacción local sin enviar tus datos a ningún servicio.</p></section>
+    <section class="content-page">
+      <div class="section-index">Formulario de demostración</div>
+      <h2>Déjanos un correo de prueba.</h2>
+      <p>Al enviar el formulario verás una confirmación en esta página. El dato no se guarda ni se transmite.</p>
+      <form class="demo-form" data-demo-form>
+        <label class="sr-only" for="demo-email">Correo electrónico</label>
+        <input id="demo-email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+        <button class="button button-dark" type="submit">Probar formulario <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-message" data-form-message aria-live="polite"></p>
+      <a class="home-link" href="index.html">← Volver al inicio</a>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="index.html">atelier <span>élise</span></a><p>Vestir con intención, vivir con libertad.</p><nav aria-label="Navegación del pie de página"><a href="menu.html">Menú general</a><a href="experiencia-usuario.html">Experiencia</a><a href="diseno-responsivo.html">Diseño responsivo</a></nav><small>© <span data-current-year>2025</span> Atelier Élise. Todos los derechos reservados.</small></footer>
+</body>
+</html>
